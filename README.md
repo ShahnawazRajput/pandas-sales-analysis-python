@@ -30,19 +30,19 @@ The following preprocessing steps were performed:
 - 	Created additional features:
 
 # 📈 Business Questions Solved
-##  1️⃣ What was the best month for sales?
+###  1️⃣ What was the best month for sales?
   - Calculated total revenue for each month.
   -	Visualized monthly sales trends using bar charts.
-##  2️⃣ Which city generated the highest sales?
+###  2️⃣ Which city generated the highest sales?
   -	Aggregated sales by city.
   -	Identified top-performing locations.
-##  3️⃣ What is the best time to display advertisements?
+###  3️⃣ What is the best time to display advertisements?
   -	Analyzed order frequency by hour.
   -	Determined peak customer purchasing hours.
-##  4️⃣ Which products are most often sold together?
+###  4️⃣ Which products are most often sold together?
   -	Used product combination analysis on duplicate Order IDs.
   -	Identified frequently purchased product pairs.
-##  5️⃣ Which product sold the most?
+###  5️⃣ Which product sold the most?
   -	Calculated total quantity sold for each product.
   -	Compared product demand against average product price.
 
