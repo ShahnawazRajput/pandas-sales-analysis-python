@@ -66,6 +66,20 @@ Sales-Analysis/
 ├── all_data.csv
 └── README.md
 ```
+## ⭐Results
+This project demonstrates practical skills in:
+
+- Data Cleaning
+- Data Wrangling
+- Exploratory Data Analysis
+- Business Intelligence
+- Data Visualization
+- Python Programming
+
+## 👨‍💻 Author
+   Shahnawaz Rana
+
+If you found this project useful, feel free to ⭐ the repository.
 
 
 
